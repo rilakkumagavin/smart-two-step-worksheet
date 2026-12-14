@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="智匯兩步學習單：跨年級差異化備課工具。免上傳版權課本，只用 ChatGPT 網頁版，輸入教師自編核心概念即可產出小圖大作答格、無題號的黑白情境填空學習單與純文字答案。">
+  <title>智匯兩步學習單｜跨年級差異化備課工具</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#workspace">跳到備課工作區</a>
+
+  <header class="site-header">
+    <a class="brand" href="#">
+      <span class="brand-mark">智</span>
+      智匯兩步學習單
+      <span class="edition">零版權上傳・差異化備課</span>
+    </a>
+    <nav aria-label="網站導覽">
+      <a href="#workspace">開始備課</a>
+      <a href="#tutorial">三分鐘教學</a>
+      <a href="#examples">原創實測</a>
+      <a href="#ethics">合規與查核</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> 概念驅動 × CHATGPT 網頁版</p>
+        <h1>免傳版權課本，<br>畫出<span class="underline">差異化</span>學習單。</h1>
+        <p class="hero-text">
+          只用 ChatGPT 網頁版，輸入老師自編的核心概念或課綱重點，<br>
+          就能依年級與難度，做出<strong>小圖、大作答格、無題號</strong>的黑白學習單與純文字答案，大幅減輕跨年級備課負擔。
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="#workspace">立即開始備課 <span>↗</span></a>
+          <a class="button secondary" href="#examples">看防災原創實測</a>
+        </div>
+        <p class="hero-note">國語・自然・社會・防災・環境・食農跨領域皆適用　／　全程免安裝軟體、零工程名詞</p>
+      </div>
+
+      <div class="hero-art">
+        <div class="paper-label">100% 公開防災常識自編｜純 ChatGPT 網頁版實測</div>
+        <a href="#examples" aria-label="查看《地震來了怎麼辦？校園防災行動》原創實測範例">
+          <img id="hero-preview-img" src="./assets/earthquake-safety-student.png" alt="跨領域防災教育《地震來了怎麼辦？校園防災行動》小圖大作答格、無題號學習單原創實測成品" width="1491" height="1055" fetchpriority="high">
+        </a>
+        <span class="stamp">零版權上傳<br><b>小圖大作答格</b></span>
+        <p>以公開防災原則原創繪製，先梳理脈絡再產出學生圖與純文字答案。</p>
+      </div>
+    </section>
+
+    <section class="safety-banner" aria-label="三大安全合規原則">
+      <div>
+        <b>① 免上傳出版社課本，避開侵權</b>
+        <span>依著作權法「保護表達、不保護概念」原則，改用老師自寫重點或課綱概念原創出題，不重製課文與原圖。</span>
+      </div>
+      <div>
+        <b>② 零個資外洩，資料留本機</b>
+        <span>本工具為純靜態網頁，輸入內容僅保存在目前瀏覽器；操作 AI 時不輸入學生姓名、學號或校內機密。</span>
+      </div>
+      <div>
+        <b>③ 教師最終把關（人工實質查核）</b>
+        <span>先審脈絡再出圖，附 8 項人工查核清單與 A4 毫米尺寸核對，未紙本試印前不宣稱通過。</span>
+      </div>
+    </section>
+
+    <div class="flow-strip" aria-label="三步驟備課流程">
+      <div><span class="tiny-number">01</span><b>輸入概念、選年級</b><span>免傳版權 PDF，設定年級與思考難度</span></div>
+      <span class="flow-arrow">→</span>
+      <div><span class="tiny-number">02</span><b>拆解脈絡再出圖</b><span>ChatGPT 先對齊重點，再產小圖大格與文字答案</span></div>
+      <span class="flow-arrow">→</span>
+      <div><span class="tiny-number">03</span><b>人工查核與匯出</b><span>局部微調、量測毫米寬高並轉單頁 A4 PDF</span></div>
+    </div>
+
+    <section id="tutorial" class="section-block">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">WATCH THE WORKFLOW</p>
+          <h2>三分鐘內，跟著做一次。</h2>
+        </div>
+        <span class="tag">台灣男聲旁白・繁體中文字幕・3 分鐘內</span>
+      </div>
+      <div class="card">
+        <video class="video-shell" controls playsinline preload="metadata" poster="./assets/earthquake-safety-student.png">
+          <source src="./media/smart-two-step-tutorial.mp4" type="video/mp4">
+          您的瀏覽器不支援內嵌影片播放，請點下方連結下載觀看。
+        </video>
+        <p class="small-note" style="font-size:14px;color:var(--ink)">
+          全程示範「完全不上傳出版社課本」，以 100% 公開防災常識自編的《地震來了怎麼辦？校園防災行動》實測操作：設定年級差異化 → 步驟 1 梳理概念脈絡 → 步驟 2 產出小圖大作答格學生圖與純文字答案 → 步驟 3 尺寸查核與單頁 A4 PDF 匯出（所有側欄與帳號頭像已裁切隱藏）。
+        </p>
+        <div class="video-links">
+          <a class="external-link" href="./demo-video.html">開啟影片專頁 ↗</a>
+          <a class="external-link" href="./media/smart-two-step-tutorial.mp4" download>下載教學影片 MP4 ↓</a>
+          <a class="external-link" href="./media/smart-two-step-tutorial.srt" download>下載繁體中文字幕 SRT ↓</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="workspace" class="section-block">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">DIFFERENTIATED PREP DESK</p>
+          <h2>設定年級與核心概念，一鍵複製指令。</h2>
+        </div>
+        <div class="save-status" id="save-status" role="status">資料僅保存在目前瀏覽器，不上傳本網站</div>
+      </div>
+
+      <div class="card config-card">
+        <h3>第一步先定調：跨年級差異化 × 免上傳版權教材</h3>
+        <div class="grade-options" role="group" aria-label="選擇年級階段">
+          <button type="button" data-grade="low" aria-pressed="false">低年級<span>1–2 年級｜生活短句・16～20 格</span></button>
+          <button type="button" data-grade="middle" aria-pressed="true">中年級<span>3–4 年級｜情境應用・20～24 格</span></button>
+          <button type="button" data-grade="high" aria-pressed="false">高年級<span>5–6 年級｜比較推論・24～30 格</span></button>
+        </div>
+        <div class="grade-description" id="grade-description"></div>
+
+        <div class="config-grid">
+          <div>
+            <label for="subject">科目／跨領域主題</label>
+            <input id="subject" type="text" placeholder="例：綜合活動／防災教育、自然／環境教育、社會">
+          </div>
+          <div>
+            <label for="topic">單元或學習主題</label>
+            <input id="topic" type="text" placeholder="例：地震來了怎麼辦？校園防災行動">
+          </div>
+          <div>
+            <label for="difficulty">思考難度（可同單元做差異化）</label>
+            <select id="difficulty">
+              <option value="基礎">基礎（概念辨識、線索明確）</option>
+              <option value="一般" selected>一般（生活情境、理解應用）</option>
+              <option value="進階">進階（比較分析、因果與決策推論）</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="preset-row" role="group" aria-label="載入無版權公開課綱範例">
+          <span class="preset-label">一鍵體驗（100% 公開知識／課綱自編，零版權風險）：</span>
+          <button type="button" class="preset-btn" data-preset="earthquake" aria-pressed="true">防災教育：地震來了怎麼辦</button>
+          <button type="button" class="preset-btn" data-preset="water" aria-pressed="false">環境教育：水循環與節水行動</button>
+          <button type="button" class="preset-btn" data-preset="food" aria-pressed="false">食農教育：從產地到餐桌</button>
+          <button type="button" class="preset-btn" id="clear-concepts">清空自填</button>
+        </div>
+
+        <label for="concepts">老師自編核心概念／課綱重點清單（免上傳出版社課本 PDF）</label>
+        <textarea id="concepts" rows="5" placeholder="用 4～8 行條列寫出這一課要教的核心知識點、步驟、比較重點或關鍵詞（不貼課本原文，也不含學生個資）。"></textarea>
+
+        <div class="config-grid">
+          <div>
+            <label for="blankAmount">填空格數（選填，建議留空自動判斷）</label>
+            <input id="blankAmount" type="text" inputmode="numeric" placeholder="留空依年級與難易度自動判斷（約 20～30 格）" aria-describedby="blank-help blank-error">
+            <p id="blank-error" class="small-note" role="status" hidden></p>
+          </div>
+          <div>
+            <label for="phonetic">注音標示</label>
+            <select id="phonetic">
+              <option value="grade">依年級（僅低年級加注音）</option>
+              <option value="off">不加注音</option>
+              <option value="on">加注音（出圖後須逐字核對）</option>
+            </select>
+          </div>
+          <div>
+            <label for="layout">列印版面</label>
+            <select id="layout">
+              <option value="橫式">A4 橫式（297×210 mm）</option>
+              <option value="直式">A4 直式（210×297 mm）</option>
+            </select>
+          </div>
+        </div>
+
+        <p id="blank-help" class="small-note">同一個單元只要切換上方「年級」或「思考難度」，即可一鍵產生不同層次的差異化學習單指令；整份固定單張 A4，不拆頁。</p>
+        <p id="font-note" class="warn-note" hidden>低年級或手動開啟注音時，圖片生成偶有字音聲調錯置，印給學生前請務必逐字查核。</p>
+        <p class="warn-note">版權與資安提醒：請勿上傳未經授權的出版社課本／習作電子檔，也不要輸入學生真實姓名或校內機密；建議在 ChatGPT 設定中關閉「為所有人改進模型」。若附加檔案，請限用老師自編講義、政府公開資料或創用 CC 開放授權素材。</p>
+      </div>
+
+      <div class="card">
+        <h3>三步驟操作：全部只在 ChatGPT 網頁版完成</h3>
+        <div class="paste-cards">
+          <article class="step-card">
+            <h4>① 先拆解概念脈絡（人工先審核心，避免 AI 亂出題）</h4>
+            <p>開啟 ChatGPT 網頁版後，直接貼上這段「步驟 1」指令。ChatGPT 會依你的概念清單整理出<strong>範圍與年級對齊 → 核心問題與 3～5 個重點 → 三至四個有關係的情境場景</strong>，並停下來等你確認。</p>
+            <div class="hero-actions">
+              <a class="button secondary" href="https://chatgpt.com/" target="_blank" rel="noopener">開啟 ChatGPT 網頁版 ↗</a>
+              <button id="copy-step1" type="button" class="button primary" data-copy="step1-prompt">複製「步驟 1：概念拆解」指令</button>
+            </div>
+            <details class="inline-details">
+              <summary>查看步驟 1 完整指令（含角色、任務、版權與防幻覺限制）</summary>
+              <label for="step1-prompt">貼到 ChatGPT 網頁版新對話</label>
+              <textarea id="step1-prompt" readonly rows="10"></textarea>
+            </details>
+          </article>
+
+          <article class="step-card">
+            <h4>② 確認脈絡後，產出「小圖大作答格」學生圖與純文字答案</h4>
+            <p>確認前一步的概念場景都正確後，在同一個對話貼上這段指令。ChatGPT 會產出<strong>黑白線稿、小巧情境插圖融合文字、寬大圓角作答格、無題號、零洩答</strong>的單張 A4 學生圖，並在下方直接列出純文字逐句答案對照（免做教師答案圖）。</p>
+            <div class="hero-actions">
+              <button id="copy-step2" type="button" class="button primary" data-copy="step2-prompt">複製「步驟 2：產出學生學習單」指令</button>
+            </div>
+            <p class="small-note">若 ChatGPT 回覆文字後尚未自動生圖，請點選輸入框的「製作圖像」或回覆「請依鎖定題句立即生成圖片」。</p>
+            <details class="inline-details">
+              <summary>查看步驟 2 完整指令</summary>
+              <label for="step2-prompt">確認拆解後，貼到同一個 ChatGPT 對話</label>
+              <textarea id="step2-prompt" readonly rows="11"></textarea>
+            </details>
+            <details class="inline-details">
+              <summary>趕時間選用：一次完成指令（同回合簡要拆解＋直接生圖）</summary>
+              <p class="small-note">適合已經確認好概念清單、想在單一回合直接出圖時使用；仍保留防侵權原創出題、小圖大格與純文字答案規則。</p>
+              <button id="copy-direct" type="button" class="copy-button" data-copy="direct-prompt">複製「一次完成」指令</button>
+              <label for="direct-prompt">一次完成完整指令</label>
+              <textarea id="direct-prompt" readonly rows="10"></textarea>
+            </details>
+          </article>
+
+          <article class="step-card">
+            <h4>③ 人工把關：局部微調或匯出單頁 A4 學生 PDF</h4>
+            <p>收到圖片後先目視檢查格數、錯字、是否洩答與手寫格大小。需要修改就用局部微調指令；確認沒問題後，請 ChatGPT 換算毫米尺寸並等比例匯出單頁 A4 PDF。</p>
+            <details open class="inline-details" style="border-top:0;padding-top:0;margin-top:6px">
+              <summary>需要修正實圖時（局部微調指令）</summary>
+              <label for="editIssues">寫下要修改的地方（留空預設為「縮圖放大格並清除錯字與洩答」）</label>
+              <textarea id="editIssues" rows="3" placeholder="例如：把各區插畫再縮小兩成、作答格再加高；修正第二區某個錯字；頁腳不要出現答案關鍵詞。"></textarea>
+              <button id="copy-edit" type="button" class="copy-button" data-copy="edit-prompt">複製「局部微調」指令</button>
+              <details class="inline-details">
+                <summary>查看局部微調指令</summary>
+                <label for="edit-prompt">貼回同一個 ChatGPT 對話</label>
+                <textarea id="edit-prompt" readonly rows="8"></textarea>
+              </details>
+            </details>
+            <details class="inline-details">
+              <summary>實圖確認無誤後，核查毫米尺寸並匯出單頁 A4 PDF</summary>
+              <p class="small-note">保留整張確認後的學生原圖不重畫，請 ChatGPT 換算實圖各作答框的 A4 毫米寬高，並等比例輸出單頁 A4 學生 PDF。</p>
+              <button id="copy-pdf" type="button" class="copy-button" data-copy="pdf-prompt">複製「核查與匯出 PDF」指令</button>
+              <details class="inline-details">
+                <summary>查看核查與匯出指令</summary>
+                <label for="pdf-prompt">確認原圖後，貼回同一個 ChatGPT 對話</label>
+                <textarea id="pdf-prompt" readonly rows="8"></textarea>
+              </details>
+            </details>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="examples" class="section-block">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">ORIGINAL ZERO-COPYRIGHT EXAMPLE</p>
+          <h2>原創實測範例：《地震來了怎麼辦？校園防災行動》</h2>
+        </div>
+        <span class="tag">零出版社教材・純 ChatGPT 網頁版實測</span>
+      </div>
+      <div class="preview-layout">
+        <div class="worksheet-preview">
+          <a href="./assets/earthquake-safety-student.png" target="_blank" rel="noopener" aria-label="放大檢視防災學習單原圖">
+            <img id="example-preview-img" src="./assets/earthquake-safety-student.png" alt="跨領域防災教育《地震來了怎麼辦？校園防災行動》學生版原圖" width="1491" height="1055" loading="lazy">
+          </a>
+          <p>點擊圖片可放大檢視細節。本圖全程以公開防災常識自編，無上傳任何有版權教材，答案採純文字逐句對照。</p>
+        </div>
+        <aside class="preview-info">
+          <p class="eyebrow">REAL WEB TEST</p>
+          <h3>中年級跨領域防災｜地震來了怎麼辦？</h3>
+          <p id="example-summary">
+            依據內政部消防署與教育部防災教育公開常識自編四大概念脈絡：<strong>震前準備 → 震時保命三步驟 → 震後安全疏散 → 餘震與災後檢視</strong>。全程只在 ChatGPT 網頁版完成拆解、生圖與單頁 A4 橫式 PDF 匯出，不製作教師答案圖。
+          </p>
+          <div class="preview-meta">
+            <span>免傳課本 PDF</span>
+            <span>小圖大作答格</span>
+            <span>無題號零洩答</span>
+            <span>純文字答案</span>
+          </div>
+          <a class="button primary" href="./assets/earthquake-safety-student.png" download>下載原創學生圖 PNG ↓</a>
+          <a class="button secondary" href="./assets/earthquake-safety-student.pdf" download>下載單頁 A4 橫式 PDF ↓</a>
+          <a class="button secondary" href="./範例/地震來了怎麼辦-防災實測.html">查看純文字答案與實測紀錄 ↗</a>
+          <p class="small-note">所有公開知識皆由人工核對正確性，畫面保留「待教師審核」標記；實際印發學生前請完成紙本試印確認手寫舒適度。</p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="ethics" class="section-block">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">ETHICS, COPYRIGHT &amp; HUMAN-IN-THE-LOOP</p>
+          <h2>倫理、版權安全與教師人工查核機制。</h2>
+        </div>
+        <span class="tag">AI 代勞・教師最終決策</span>
+      </div>
+
+      <div class="ethics-grid">
+        <article class="ethics-card">
+          <h3>1. 智財合規（概念驅動、免傳課本）</h3>
+          <p>不要求老師上傳出版社電子書或習作 PDF，改以自編概念重點、108 課綱條目或政府公開防災／環境／食農知識出題，且提示詞明定「原創全新生活情境、不抄課文、原創黑白插畫」。</p>
+        </article>
+        <article class="ethics-card">
+          <h3>2. 資安與個資隔離</h3>
+          <p>純靜態網頁零後端儲存、不蒐集使用者輸入；操作流程不涉及學生姓名、成績、輔導紀錄或校內機密公文，並於工作區提醒關閉外部 AI 模型訓練選項。</p>
+        </article>
+        <article class="ethics-card">
+          <h3>3. 兩關人工審查（防 AI 幻覺）</h3>
+          <p>步驟 1 強制停下由教師審核心知識與正確性，步驟 3 結合下方 8 項教師查核清單與 A4 毫米寬高檢查，確保所有教材內容與手寫空間由第一線教師最終把關。</p>
+        </article>
+      </div>
+
+      <div class="card" style="margin-top:20px" id="acceptance">
+        <h3>教師人工查核清單（逐項看過後手動勾選，系統不自動勾選）</h3>
+        <div class="check-area">
+          <fieldset>
+            <legend>一、版權、資安與個資合規</legend>
+            <div class="check-grid">
+              <label><input type="checkbox" data-check="copyright"> 未上傳未授權之出版社課本／習作，題句與插圖皆為原創情境</label>
+              <label><input type="checkbox" data-check="privacy"> 提示詞與圖片完全不含學生個資、校內機密與私密帳號資訊</label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>二、看圖核查與防 AI 幻覺</legend>
+            <div class="check-grid">
+              <label><input type="checkbox" data-check="facts"> 知識概念、安全原則與純文字答案已人工查核，無錯誤或 AI 幻覺</label>
+              <label><input type="checkbox" data-check="blanks"> 實圖格數正確、無題號／分區序號／頁碼，且全頁含頁腳無洩答</label>
+              <label><input type="checkbox" data-check="visual"> 小巧插圖緊貼題意、無誤導空白框，繁體字清楚無錯字</label>
+              <label><input type="checkbox" data-check="space"> 作答框寬大好寫（對照 A4 毫米估算），單頁 A4 PDF 版面無裁切</label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>三、教師最終把關與紙本試印</legend>
+            <div class="check-grid">
+              <label><input type="checkbox" data-check="diff"> 語句難度、概念深度與注音設定符合班級學生程度</label>
+              <label><input type="checkbox" data-check="print"> 已完成實際紙本試印與手寫空間確認，核可後才發給學生</label>
+            </div>
+          </fieldset>
+          <p id="check-count" role="status">已確認 0／8 項</p>
+          <button type="button" class="copy-button" id="copy-checklist">複製教師查核紀錄</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing">
+      <span>AI 擔任數位助教・教育專業回到教師手中</span>
+      <p>省下排版與重複出題的時間，<br>把心力留給課堂上與孩子互動的每一刻。</p>
+      <a class="external-link" href="#workspace">回到備課工作區 ↑</a>
+    </section>
+  </main>
+
+  <footer>
+    <span>智匯兩步學習單 · 跨年級差異化備課工具</span>
+    <p>本工具為純靜態前端網頁，不蒐集或上傳任何輸入內容。所有 AI 產出皆須經教師人工實質審查與紙本試印確認後方可帶入課堂使用。</p>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
