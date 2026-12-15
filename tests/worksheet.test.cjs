@@ -3,8 +3,9 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const vm = require('node:vm');
 
-const html = fs.readFileSync('index.html', 'utf8');
-const code = fs.readFileSync('script.js', 'utf8');
+const path = require('node:path');
+const html = fs.readFileSync(path.join(__dirname, '../index.html'), 'utf8');
+const code = fs.readFileSync(path.join(__dirname, '../script.js'), 'utf8');
 
 function setup(saved = {}) {
   let clipboard = '';
@@ -226,4 +227,13 @@ test('blocked clipboard reveals collapsed prompt and selects text for manual cop
   assert.equal(details.open, true);
   assert.equal(selected, true);
   assert.match(app.ids.get('toast').textContent, /Ctrl\+C/);
+});
+
+test('核對實際輸出的四段指令與頁尾原始碼連結', () => {
+  const app = setup();
+  for (const id of ['step2-prompt', 'direct-prompt'])
+    assert.match(app.ids.get(id).value, /圖上文字和答案清單不一致時要標出/);
+  assert.match(app.ids.get('edit-prompt').value, /局部修改後逐句比對前後版本/);
+  assert.match(app.ids.get('pdf-prompt').value, /毫米核查要實際用程式量測/);
+  assert.ok(html.match(/<footer[^>]*>([\s\S]*?)<\/footer>/)?.[1].includes('https://github.com/rilakkumagavin/smart-two-step-worksheet'));
 });
